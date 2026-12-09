@@ -2,12 +2,22 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>citb558-course-project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My First Website</title>
+    <link rel="stylesheet" href="src/style.css" type="text/css" />
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+    <header>
+      <div>
+        <nav>
+          <button onclick="route(event, '/')">HOME</button>
+          <button onclick="route(event, '/listing')">LISTING</button>
+          <button onclick="route(event, '/profile')">PROFILE</button>
+        </nav>
+      </div>
+    </header>
+
+    <footer></footer>
   </body>
+  <script src="src/main.js"></script>
 </html>
