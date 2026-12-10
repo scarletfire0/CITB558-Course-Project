@@ -1,23 +1,28 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>My First Website</title>
-    <link rel="stylesheet" href="src/style.css" type="text/css" />
-  </head>
-  <body>
-    <header>
-      <div>
-        <nav>
-          <button onclick="route(event, '/')">HOME</button>
-          <button onclick="route(event, '/listing')">LISTING</button>
-          <button onclick="route(event, '/profile')">PROFILE</button>
-        </nav>
-      </div>
-    </header>
 
-    <footer></footer>
-  </body>
-  <script src="src/main.js"></script>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My First Website</title>
+  <link rel="stylesheet" href="src/style.css" type="text/css" />
+</head>
+
+<body>
+  <header>
+    <div>
+      <nav>
+        <button onclick="route(event, '/')">HOME</button>
+        <button onclick="route(event, '/listing')">LISTING</button>
+        <button onclick="route(event, '/profile')">PROFILE</button>
+        <button onclick="route(event, '/')">New Listing</button>
+
+      </nav>
+    </div>
+  </header>
+  <div id="page-injection"></div>
+  <footer></footer>
+</body>
+<script src="src/main.js"></script>
+
 </html>
