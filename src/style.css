@@ -42,7 +42,7 @@ div.content {
   height: 1000px;
 }
 
-@media screen and (max-width: 900px) {
+@media screen /*and (max-width: 900px)*/ {
   ul.sidenav {
     width: 100%;
     height: auto;
@@ -62,4 +62,8 @@ div.content {
     text-align: center;
     float: none;
   }
+}
+
+.h1{
+  text-align: center;
 }
